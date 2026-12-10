@@ -1,0 +1,9 @@
+{
+  "name": "agentdesk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "连接 Codex Pool 的独立本地 Agent 客户端",
+  "engines": {"node": ">=22.15.0"},
+  "scripts": {"start": "node src/server.mjs --open", "test": "node --test test/*.test.mjs", "check": "node scripts/check.mjs"}
+}

@@ -1,0 +1,8 @@
+{
+  "apiBase": "http://127.0.0.1:3210/api/v1",
+  "dashboardUrl": "http://127.0.0.1:3210",
+  "model": "gpt-6.1-sol",
+  "brainDir": "",
+  "mcpConfig": "",
+  "preferredSource": ""
+}

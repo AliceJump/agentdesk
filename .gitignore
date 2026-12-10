@@ -1,0 +1,9 @@
+node_modules/
+.research/
+data/
+dist/
+runtime/
+*.log
+*.sqlite*
+config.local.json
+node-path.txt
